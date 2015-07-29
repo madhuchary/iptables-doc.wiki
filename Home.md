@@ -2,7 +2,7 @@ Welcome to the iptables-doc wiki!
 
 IPtables terminology
 
-Drop/Deny
+Drop/Deny</br>
 Reject
 State 
 Chain 
